@@ -1,0 +1,21 @@
+
+body {
+  font-family: sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+h1 {
+  background-color: #2f74c0;
+  color: white;
+  padding: 10px;
+  margin: 0;
+}
+
+#editor {
+  padding: 20px;
+  min-height: 80vh;
+  outline: none;
+  font-size: 16px;
+  line-height: 1.5;
+}
